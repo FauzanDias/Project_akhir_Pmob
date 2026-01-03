@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="E-TICKET BOOKING"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_gravity="center"
+        android:textColor="@color/black"
+        android:layout_marginBottom="16dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvTicketToko"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nama Toko"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"/>
+
+    <ImageView
+        android:id="@+id/imgTicketUnit"
+        android:layout_width="200dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"
+        android:scaleType="fitCenter"
+        android:src="@mipmap/ic_launcher"/>
+
+    <TextView
+        android:id="@+id/tvTicketUnitNama"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Unit Name"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"/>
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp">
+
+        <TableRow android:layout_marginBottom="8dp">
+            <TextView android:text="Penyewa" android:textColor="#757575" android:layout_weight="1"/>
+            <TextView android:id="@+id/tvTicketPenyewa" android:text="Nama" android:textStyle="bold" android:gravity="end"/>
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="8dp">
+            <TextView android:text="Waktu" android:textColor="#757575" android:layout_weight="1"/>
+            <TextView android:id="@+id/tvTicketWaktu" android:text="Tanggal • Jam" android:textStyle="bold" android:gravity="end"/>
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="8dp">
+            <TextView android:text="Total Bayar" android:textColor="#757575" android:layout_weight="1"/>
+            <TextView android:id="@+id/tvTicketTotal" android:text="Rp 0" android:textStyle="bold" android:textColor="#1976D2" android:gravity="end"/>
+        </TableRow>
+    </TableLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="tunjukkan tiket booking ini ke agent sewa orderan anda sebelum durasi penyewaan di mulai."
+        android:textAlignment="center"
+        android:textColor="#D32F2F"
+        android:textSize="14sp"
+        android:textStyle="italic"/>
+
+    <Button
+        android:id="@+id/btnCloseTicket"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tutup"
+        android:layout_marginTop="24dp"
+        style="@style/Widget.MaterialComponents.Button.TextButton"/>
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "338373558988",
+    "firebase_url": "https://rentalmaps-300cf-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "rentalmaps-300cf",
+    "storage_bucket": "rentalmaps-300cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338373558988:android:c255466fd8f28573b0f869",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5082PB5um1KfloblBxhixy_X8b1LSedw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
